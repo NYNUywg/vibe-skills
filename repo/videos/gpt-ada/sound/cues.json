@@ -1,0 +1,1694 @@
+{
+ "duration": 161,
+ "seed": 7,
+ "headroom_db": -4,
+ "cues": [
+  {
+   "id": "bed-vault",
+   "at": 0.1,
+   "gen": "room_tone",
+   "gain_db": -28,
+   "pan": 0.0,
+   "dur": 17.4,
+   "args": {
+    "seed": 11
+   },
+   "fade_in": 0.4,
+   "fade_out": 0.8,
+   "lp": 3000
+  },
+  {
+   "id": "hum-vault",
+   "at": 0.1,
+   "gen": "hum",
+   "gain_db": -28,
+   "pan": 0.0,
+   "dur": 17.3,
+   "args": {
+    "seed": 12,
+    "f0": 48.0,
+    "harmonics": [
+     1,
+     0.4,
+     0.2
+    ],
+    "am": 0.2
+   },
+   "fade_in": 0.8,
+   "fade_out": 0.8
+  },
+  {
+   "id": "bed-chip",
+   "at": 29.6,
+   "gen": "room_tone",
+   "gain_db": -29,
+   "pan": 0.0,
+   "dur": 17.4,
+   "args": {
+    "seed": 13
+   },
+   "fade_in": 0.6,
+   "fade_out": 0.7,
+   "lp": 3500
+  },
+  {
+   "id": "bed-agents",
+   "at": 46.7,
+   "gen": "hum",
+   "gain_db": -27,
+   "pan": 0.0,
+   "dur": 17.4,
+   "args": {
+    "seed": 14,
+    "f0": 55.0,
+    "harmonics": [
+     1,
+     0.5,
+     0.25
+    ],
+    "am": 0.3
+   },
+   "fade_in": 0.8,
+   "fade_out": 0.8
+  },
+  {
+   "id": "bed-lab",
+   "at": 63.6,
+   "gen": "room_tone",
+   "gain_db": -28,
+   "pan": 0.0,
+   "dur": 13.2,
+   "args": {
+    "seed": 15
+   },
+   "fade_in": 0.6,
+   "fade_out": 0.7,
+   "lp": 3200
+  },
+  {
+   "id": "bed-rain",
+   "at": 71.9,
+   "gen": "wind",
+   "gain_db": -28,
+   "pan": 0.0,
+   "dur": 5.2,
+   "args": {
+    "seed": 16
+   },
+   "fade_in": 0.5,
+   "fade_out": 0.6
+  },
+  {
+   "id": "bed-engine",
+   "at": 72.0,
+   "gen": "hum",
+   "gain_db": -21,
+   "pan": 0.0,
+   "dur": 4.8,
+   "args": {
+    "seed": 17,
+    "f0": 70.0,
+    "harmonics": [
+     1,
+     0.6,
+     0.3
+    ],
+    "am": 0.42
+   },
+   "fade_in": 0.4,
+   "fade_out": 0.5
+  },
+  {
+   "id": "bed-dip",
+   "at": 76.5,
+   "gen": "room_tone",
+   "gain_db": -26,
+   "pan": 0.0,
+   "dur": 17.4,
+   "args": {
+    "seed": 18
+   },
+   "fade_in": 0.5,
+   "fade_out": 0.6,
+   "lp": 1800
+  },
+  {
+   "id": "hum-dip",
+   "at": 76.6,
+   "gen": "hum",
+   "gain_db": -26,
+   "pan": 0.0,
+   "dur": 17.0,
+   "args": {
+    "seed": 19,
+    "f0": 41.0,
+    "harmonics": [
+     1,
+     0.3,
+     0.15
+    ],
+    "am": 0.16
+   },
+   "fade_in": 0.6,
+   "fade_out": 0.5
+  },
+  {
+   "id": "bed-spread",
+   "at": 106.2,
+   "gen": "room_tone",
+   "gain_db": -29,
+   "pan": 0.0,
+   "dur": 57.0,
+   "args": {
+    "seed": 20
+   },
+   "fade_in": 0.8,
+   "fade_out": 1.2,
+   "lp": 4000
+  },
+  {
+   "id": "seam-light",
+   "at": 2.3,
+   "gen": "swell",
+   "gain_db": -24,
+   "pan": 0.0,
+   "dur": 0.9,
+   "args": {
+    "seed": 21,
+    "f_lo": 3000,
+    "f_hi": 9000,
+    "curve": 2.0
+   },
+   "fade_in": 0.4,
+   "fade_out": 0.2
+  },
+  {
+   "id": "arc-in",
+   "at": 4.343,
+   "gen": "brass_tick",
+   "gain_db": -21,
+   "pan": -0.3,
+   "args": {
+    "seed": 22,
+    "size": 1.15
+   }
+  },
+  {
+   "id": "concept-note",
+   "at": 8.595,
+   "gen": "bell",
+   "gain_db": -15,
+   "pan": 0.0,
+   "args": {
+    "note": "C5",
+    "dur": 2.6,
+    "seed": 23,
+    "bright": 0.45
+   }
+  },
+  {
+   "id": "concept-settle",
+   "at": 8.615,
+   "gen": "settle",
+   "gain_db": -19,
+   "pan": 0.0,
+   "args": {
+    "seed": 24,
+    "size": 1.1
+   }
+  },
+  {
+   "id": "glimmer",
+   "at": 12.846,
+   "gen": "swell",
+   "gain_db": -14,
+   "pan": 0.0,
+   "dur": 1.2,
+   "args": {
+    "seed": 25,
+    "f_lo": 500,
+    "f_hi": 5000,
+    "curve": 2.2
+   },
+   "fade_in": 0.5,
+   "fade_out": 0.4
+  },
+  {
+   "id": "glimmer-tick",
+   "at": 12.886,
+   "gen": "brass_tick",
+   "gain_db": -25,
+   "pan": 0.25,
+   "args": {
+    "seed": 26,
+    "size": 0.9
+   }
+  },
+  {
+   "id": "title-bloom",
+   "at": 15.248,
+   "gen": "swell",
+   "gain_db": -5,
+   "pan": 0.0,
+   "dur": 1.9,
+   "args": {
+    "seed": 27,
+    "f_lo": 250,
+    "f_hi": 7000,
+    "curve": 2.6,
+    "sub_hz": 87.3
+   },
+   "fade_in": 0.3,
+   "fade_out": 0.25
+  },
+  {
+   "id": "title-settle",
+   "at": 17.118,
+   "gen": "settle",
+   "gain_db": -14,
+   "pan": 0.0,
+   "args": {
+    "seed": 28,
+    "size": 1.5
+   }
+  },
+  {
+   "id": "title-note",
+   "at": 17.157999999999998,
+   "gen": "bell",
+   "gain_db": -17,
+   "pan": -0.12,
+   "args": {
+    "note": "F4",
+    "dur": 3.0,
+    "seed": 29,
+    "bright": 0.4
+   }
+  },
+  {
+   "id": "title-note2",
+   "at": 17.677999999999997,
+   "gen": "soft_piano",
+   "gain_db": -19,
+   "pan": 0.12,
+   "args": {
+    "note": "C5",
+    "dur": 3.0,
+    "seed": 30,
+    "vel": 0.6
+   }
+  },
+  {
+   "id": "seal-stamp",
+   "at": 18.62,
+   "gen": "brass_tick",
+   "gain_db": -20,
+   "pan": 0.35,
+   "args": {
+    "seed": 31,
+    "size": 0.75
+   }
+  },
+  {
+   "id": "seal-settle",
+   "at": 18.66,
+   "gen": "settle",
+   "gain_db": -26,
+   "pan": 0.3,
+   "args": {
+    "seed": 32,
+    "size": 0.6
+   }
+  },
+  {
+   "id": "date-in",
+   "at": 21.7,
+   "gen": "pluck",
+   "gain_db": -21,
+   "pan": -0.3,
+   "args": {
+    "note": "F3",
+    "dur": 1.8,
+    "seed": 33,
+    "bright": 0.4
+   }
+  },
+  {
+   "id": "voyager-card",
+   "at": 21.649,
+   "gen": "settle",
+   "gain_db": -23,
+   "pan": 0.0,
+   "args": {
+    "seed": 34,
+    "size": 0.8
+   }
+  },
+  {
+   "id": "partner-tick",
+   "at": [
+    21.749,
+    21.969,
+    22.189,
+    22.409,
+    22.629
+   ],
+   "gen": "brass_tick",
+   "gain_db": -26,
+   "pan": [
+    -0.5,
+    -0.35,
+    -0.2,
+    0.25,
+    0.45
+   ],
+   "args": {
+    "size": 0.85
+   },
+   "rotate": true,
+   "fade_in": 0.002,
+   "fade_out": 0.05
+  },
+  {
+   "id": "first-model",
+   "at": 25.650000000000002,
+   "gen": "bell",
+   "gain_db": -17,
+   "pan": 0.0,
+   "args": {
+    "note": "F4",
+    "dur": 2.4,
+    "seed": 35,
+    "bright": 0.4
+   }
+  },
+  {
+   "id": "first-model-settle",
+   "at": 25.650000000000002,
+   "gen": "settle",
+   "gain_db": -22,
+   "pan": 0.0,
+   "args": {
+    "seed": 36,
+    "size": 0.9
+   }
+  },
+  {
+   "id": "die-build",
+   "at": 29.95,
+   "gen": "swell",
+   "gain_db": -25,
+   "pan": 0.1,
+   "dur": 1.55,
+   "args": {
+    "seed": 37,
+    "f_lo": 600,
+    "f_hi": 6000,
+    "curve": 2.0
+   },
+   "fade_in": 0.3,
+   "fade_out": 0.15
+  },
+  {
+   "id": "die-settle",
+   "at": 31.6,
+   "gen": "settle",
+   "gain_db": -20,
+   "pan": 0.25,
+   "args": {
+    "seed": 38,
+    "size": 1.0
+   }
+  },
+  {
+   "id": "spec-type",
+   "at": 30.002,
+   "gen": "scratch",
+   "gain_db": -25,
+   "pan": -0.35,
+   "dur": 3.6,
+   "args": {
+    "seed": 39
+   },
+   "fade_in": 0.1,
+   "fade_out": 0.2,
+   "lp": 5500
+  },
+  {
+   "id": "pass-stamp",
+   "at": 33.72,
+   "gen": "brass_tick",
+   "gain_db": -21,
+   "pan": -0.25,
+   "args": {
+    "seed": 40,
+    "size": 0.7
+   }
+  },
+  {
+   "id": "sim-ok",
+   "at": [
+    34.61,
+    35.23,
+    35.85
+   ],
+   "gen": "brass_tick",
+   "gain_db": -29,
+   "pan": [
+    -0.38,
+    -0.38,
+    -0.38
+   ],
+   "args": {
+    "size": 1.05
+   },
+   "rotate": true,
+   "fade_out": 0.04
+  },
+  {
+   "id": "speed-note",
+   "at": 38.404999999999994,
+   "gen": "bell",
+   "gain_db": -15,
+   "pan": -0.3,
+   "args": {
+    "note": "C5",
+    "dur": 2.8,
+    "seed": 41,
+    "bright": 0.5
+   }
+  },
+  {
+   "id": "speed-settle",
+   "at": 38.404999999999994,
+   "gen": "settle",
+   "gain_db": -20,
+   "pan": -0.25,
+   "args": {
+    "seed": 42,
+    "size": 1.2
+   }
+  },
+  {
+   "id": "gdpx-row1",
+   "at": 42.706,
+   "gen": "pluck",
+   "gain_db": -21,
+   "pan": -0.35,
+   "args": {
+    "note": "F3",
+    "dur": 1.6,
+    "seed": 43,
+    "bright": 0.45
+   }
+  },
+  {
+   "id": "gdpx-37",
+   "at": 44.3,
+   "gen": "bell",
+   "gain_db": -19,
+   "pan": -0.2,
+   "args": {
+    "note": "F4",
+    "dur": 2.0,
+    "seed": 44,
+    "bright": 0.4
+   }
+  },
+  {
+   "id": "gdpx-row2",
+   "at": 44.62,
+   "gen": "pluck",
+   "gain_db": -24,
+   "pan": -0.35,
+   "args": {
+    "note": "C4",
+    "dur": 1.4,
+    "seed": 45,
+    "bright": 0.35
+   }
+  },
+  {
+   "id": "gdpx-156",
+   "at": 45.7,
+   "gen": "brass_tick",
+   "gain_db": -26,
+   "pan": -0.3,
+   "args": {
+    "seed": 46,
+    "size": 1.0
+   }
+  },
+  {
+   "id": "ring-in",
+   "at": 47.2,
+   "gen": "swell",
+   "gain_db": -23,
+   "pan": 0.1,
+   "dur": 1.6,
+   "args": {
+    "seed": 47,
+    "f_lo": 700,
+    "f_hi": 6500,
+    "curve": 2.2
+   },
+   "fade_in": 0.4,
+   "fade_out": 0.3
+  },
+  {
+   "id": "code-dust",
+   "at": 49.3,
+   "gen": "dust",
+   "gain_db": -31,
+   "pan": 0.1,
+   "dur": 10.0,
+   "args": {
+    "seed": 48,
+    "rate": 11.0
+   },
+   "fade_in": 0.4,
+   "fade_out": 0.4
+  },
+  {
+   "id": "row-days",
+   "at": 51.129000000000005,
+   "gen": "pluck",
+   "gain_db": -19,
+   "pan": -0.45,
+   "args": {
+    "note": "F3",
+    "dur": 2.0,
+    "seed": 49,
+    "bright": 0.45
+   }
+  },
+  {
+   "id": "row-lines",
+   "at": 53.22,
+   "gen": "bell",
+   "gain_db": -17,
+   "pan": -0.4,
+   "args": {
+    "note": "C5",
+    "dur": 2.2,
+    "seed": 50,
+    "bright": 0.4
+   }
+  },
+  {
+   "id": "row-pass",
+   "at": 57.49,
+   "gen": "pluck",
+   "gain_db": -20,
+   "pan": -0.45,
+   "args": {
+    "note": "C4",
+    "dur": 1.8,
+    "seed": 51,
+    "bright": 0.45
+   }
+  },
+  {
+   "id": "row-words",
+   "at": 59.92,
+   "gen": "bell",
+   "gain_db": -16,
+   "pan": -0.35,
+   "args": {
+    "note": "F5",
+    "dur": 2.6,
+    "seed": 52,
+    "bright": 0.35
+   }
+  },
+  {
+   "id": "row-words-settle",
+   "at": 59.92,
+   "gen": "settle",
+   "gain_db": -23,
+   "pan": -0.3,
+   "args": {
+    "seed": 53,
+    "size": 0.8
+   }
+  },
+  {
+   "id": "arm-servo",
+   "at": 65.0,
+   "gen": "gliss_noise",
+   "gain_db": -26,
+   "pan": 0.05,
+   "dur": 2.2,
+   "args": {
+    "seed": 54,
+    "path": [
+     [
+      0,
+      260
+     ],
+     [
+      2.2,
+      480
+     ]
+    ],
+    "bw": 0.6
+   },
+   "fade_in": 0.15,
+   "fade_out": 0.25
+  },
+  {
+   "id": "vase-out",
+   "at": 67.2,
+   "gen": "settle",
+   "gain_db": -20,
+   "pan": 0.05,
+   "args": {
+    "seed": 55,
+    "size": 0.9
+   }
+  },
+  {
+   "id": "miss-tick",
+   "at": [
+    66.46,
+    66.94,
+    67.42
+   ],
+   "gen": "brass_tick",
+   "gain_db": -25,
+   "pan": 0.3,
+   "args": {
+    "size": 0.65
+   },
+   "rotate": true,
+   "fade_out": 0.03
+  },
+  {
+   "id": "piano-run",
+   "at": [
+    68.464,
+    68.614,
+    68.764,
+    68.914,
+    69.064,
+    69.214,
+    69.364,
+    69.514,
+    69.664,
+    69.814
+   ],
+   "gen": "pluck",
+   "gain_db": -22,
+   "pan": [
+    -0.25,
+    -0.15,
+    -0.05,
+    0.05,
+    0.15,
+    0.25,
+    0.35,
+    0.4,
+    0.4,
+    0.3
+   ],
+   "dur": 1.4,
+   "args": {
+    "bright": 0.55,
+    "vel": 0.8
+   },
+   "rotate": true
+  },
+  {
+   "id": "piano-done",
+   "at": 70.06400000000001,
+   "gen": "bell",
+   "gain_db": -17,
+   "pan": 0.3,
+   "args": {
+    "note": "C5",
+    "dur": 2.4,
+    "seed": 56,
+    "bright": 0.45
+   }
+  },
+  {
+   "id": "piano-settle",
+   "at": 70.06400000000001,
+   "gen": "settle",
+   "gain_db": -23,
+   "pan": 0.25,
+   "args": {
+    "seed": 57,
+    "size": 0.85
+   }
+  },
+  {
+   "id": "prompt-type",
+   "at": 72.5,
+   "gen": "scratch",
+   "gain_db": -26,
+   "pan": -0.35,
+   "dur": 1.1,
+   "args": {
+    "seed": 58
+   },
+   "fade_in": 0.05,
+   "fade_out": 0.15,
+   "lp": 5500
+  },
+  {
+   "id": "world-swell",
+   "at": 73.55,
+   "gen": "swell",
+   "gain_db": -13,
+   "pan": 0.1,
+   "dur": 0.9,
+   "args": {
+    "seed": 59,
+    "f_lo": 300,
+    "f_hi": 5000,
+    "curve": 2.0
+   },
+   "fade_in": 0.3,
+   "fade_out": 0.3
+  },
+  {
+   "id": "dip-in",
+   "at": 76.58,
+   "gen": "rumble",
+   "gain_db": -17,
+   "pan": 0.0,
+   "dur": 2.2,
+   "args": {
+    "seed": 60,
+    "fc": 80.0,
+    "decay": 1.2,
+    "thump_hz": 44.0
+   },
+   "fade_in": 0.02,
+   "fade_out": 0.5
+  },
+  {
+   "id": "critical-tick",
+   "at": 78.56,
+   "gen": "brass_tick",
+   "gain_db": -20,
+   "pan": 0.2,
+   "args": {
+    "seed": 61,
+    "size": 1.35
+   }
+  },
+  {
+   "id": "critical-settle",
+   "at": 79.1,
+   "gen": "settle",
+   "gain_db": -21,
+   "pan": 0.2,
+   "args": {
+    "seed": 62,
+    "size": 0.55
+   }
+  },
+  {
+   "id": "risk-cyber",
+   "at": 80.879,
+   "gen": "brass_tick",
+   "gain_db": -21,
+   "pan": -0.35,
+   "args": {
+    "seed": 63,
+    "size": 1.0
+   }
+  },
+  {
+   "id": "risk-bio",
+   "at": 85.32,
+   "gen": "brass_tick",
+   "gain_db": -23,
+   "pan": -0.35,
+   "args": {
+    "seed": 64,
+    "size": 0.9
+   }
+  },
+  {
+   "id": "risk-self",
+   "at": 87.52,
+   "gen": "brass_tick",
+   "gain_db": -23,
+   "pan": -0.35,
+   "args": {
+    "seed": 65,
+    "size": 0.9
+   }
+  },
+  {
+   "id": "door-close",
+   "at": 89.47099999999999,
+   "gen": "gliss_noise",
+   "gain_db": -24,
+   "pan": 0.0,
+   "dur": 3.2,
+   "args": {
+    "seed": 66,
+    "path": [
+     [
+      0,
+      420
+     ],
+     [
+      3.2,
+      84
+     ]
+    ],
+    "bw": 0.55
+   },
+   "fade_in": 0.2,
+   "fade_out": 0.15
+  },
+  {
+   "id": "door-seal",
+   "at": 93.1,
+   "gen": "settle",
+   "gain_db": -21,
+   "pan": 0.0,
+   "args": {
+    "seed": 67,
+    "size": 0.8
+   }
+  },
+  {
+   "id": "lift-swell",
+   "at": 92.35,
+   "gen": "swell",
+   "gain_db": -9,
+   "pan": 0.0,
+   "dur": 1.25,
+   "args": {
+    "seed": 68,
+    "f_lo": 300,
+    "f_hi": 7500,
+    "curve": 2.8,
+    "sub_hz": 87.3
+   },
+   "fade_in": 0.2,
+   "fade_out": 0.12
+  },
+  {
+   "id": "lift-impact",
+   "at": 93.62,
+   "gen": "rumble",
+   "gain_db": -3,
+   "pan": 0.0,
+   "dur": 1.7,
+   "args": {
+    "seed": 69,
+    "fc": 72.0,
+    "decay": 1.1,
+    "thump_hz": 43.65
+   },
+   "fade_in": 0.005,
+   "fade_out": 0.4
+  },
+  {
+   "id": "lift-settle",
+   "at": 93.64,
+   "gen": "settle",
+   "gain_db": -13,
+   "pan": 0.25,
+   "args": {
+    "seed": 70,
+    "size": 1.6
+   }
+  },
+  {
+   "id": "lift-note",
+   "at": 93.68,
+   "gen": "bell",
+   "gain_db": -15,
+   "pan": 0.3,
+   "args": {
+    "note": "F4",
+    "dur": 3.2,
+    "seed": 71,
+    "bright": 0.5
+   }
+  },
+  {
+   "id": "lift-note2",
+   "at": 94.2,
+   "gen": "bell",
+   "gain_db": -18,
+   "pan": 0.15,
+   "args": {
+    "note": "C5",
+    "dur": 3.0,
+    "seed": 72,
+    "bright": 0.45
+   }
+  },
+  {
+   "id": "quote-type",
+   "at": 98.024,
+   "gen": "scratch",
+   "gain_db": -28,
+   "pan": -0.25,
+   "dur": 2.3,
+   "args": {
+    "seed": 73
+   },
+   "fade_in": 0.1,
+   "fade_out": 0.2,
+   "lp": 5000
+  },
+  {
+   "id": "windows-dust",
+   "at": 102.376,
+   "gen": "dust",
+   "gain_db": -28,
+   "pan": 0.25,
+   "dur": 2.5,
+   "args": {
+    "seed": 74,
+    "rate": 18.0
+   },
+   "fade_in": 0.3,
+   "fade_out": 0.5
+  },
+  {
+   "id": "spread-note",
+   "at": 102.186,
+   "gen": "pluck",
+   "gain_db": -20,
+   "pan": 0.1,
+   "args": {
+    "note": "F4",
+    "dur": 2.2,
+    "seed": 75,
+    "bright": 0.5
+   }
+  },
+  {
+   "id": "recap-1",
+   "at": 106.39999999999999,
+   "gen": "pluck",
+   "gain_db": -21,
+   "pan": -0.4,
+   "args": {
+    "note": "F3",
+    "dur": 1.7,
+    "seed": 76,
+    "bright": 0.45
+   }
+  },
+  {
+   "id": "recap-2",
+   "at": 108.52,
+   "gen": "pluck",
+   "gain_db": -21,
+   "pan": -0.4,
+   "args": {
+    "note": "C4",
+    "dur": 1.7,
+    "seed": 77,
+    "bright": 0.45
+   }
+  },
+  {
+   "id": "recap-3",
+   "at": 110.64999999999999,
+   "gen": "pluck",
+   "gain_db": -21,
+   "pan": -0.4,
+   "args": {
+    "note": "F4",
+    "dur": 1.7,
+    "seed": 78,
+    "bright": 0.45
+   }
+  },
+  {
+   "id": "recap-4",
+   "at": 112.77,
+   "gen": "pluck",
+   "gain_db": -21,
+   "pan": -0.4,
+   "args": {
+    "note": "G4",
+    "dur": 1.7,
+    "seed": 79,
+    "bright": 0.45
+   }
+  },
+  {
+   "id": "recap-first-chime",
+   "at": 107.62,
+   "gen": "bell",
+   "gain_db": -22,
+   "pan": 0.15,
+   "args": {
+    "note": "C5",
+    "dur": 2.0,
+    "seed": 81,
+    "bright": 0.4
+   }
+  },
+  {
+   "id": "copies-tick",
+   "at": [
+    110.65,
+    110.73,
+    110.81,
+    110.89
+   ],
+   "gen": "brass_tick",
+   "gain_db": -27,
+   "pan": [
+    0.1,
+    0.45,
+    0.1,
+    0.45
+   ],
+   "args": {
+    "size": 0.7
+   },
+   "rotate": true
+  },
+  {
+   "id": "everyone-swell",
+   "at": 110.2,
+   "gen": "swell",
+   "gain_db": -23,
+   "pan": 0.2,
+   "dur": 0.85,
+   "args": {
+    "seed": 82,
+    "f_lo": 500,
+    "f_hi": 6000,
+    "curve": 2.2
+   },
+   "fade_in": 0.25,
+   "fade_out": 0.2
+  },
+  {
+   "id": "everyone-note",
+   "at": 110.678,
+   "gen": "bell",
+   "gain_db": -17,
+   "pan": 0.15,
+   "args": {
+    "note": "F5",
+    "dur": 2.6,
+    "seed": 83,
+    "bright": 0.4
+   }
+  },
+  {
+   "id": "ada-note",
+   "at": 114.92,
+   "gen": "soft_piano",
+   "gain_db": -17,
+   "pan": -0.2,
+   "args": {
+    "note": "F4",
+    "dur": 3.0,
+    "seed": 84,
+    "vel": 0.65
+   }
+  },
+  {
+   "id": "ada-settle",
+   "at": 114.89999999999999,
+   "gen": "settle",
+   "gain_db": -25,
+   "pan": -0.25,
+   "args": {
+    "seed": 85,
+    "size": 0.7
+   }
+  },
+  {
+   "id": "gears-turn",
+   "at": [
+    116.8,
+    117.42,
+    118.04,
+    118.62
+   ],
+   "gen": "brass_tick",
+   "gain_db": -28,
+   "pan": 0.22,
+   "args": {
+    "size": 1.2
+   },
+   "rotate": true,
+   "fade_out": 0.05
+  },
+  {
+   "id": "ada-staff",
+   "at": [
+    119.331,
+    119.751,
+    120.171,
+    120.631,
+    121.031,
+    121.431,
+    121.831,
+    122.231
+   ],
+   "gen": "pluck",
+   "gain_db": -19,
+   "pan": [
+    -0.25,
+    -0.15,
+    -0.05,
+    0.05,
+    0.2,
+    0.3,
+    0.38,
+    0.42
+   ],
+   "dur": 1.5,
+   "args": {
+    "bright": 0.58,
+    "vel": 0.85
+   },
+   "rotate": true
+  },
+  {
+   "id": "ada-staff-settle",
+   "at": 122.481,
+   "gen": "bell",
+   "gain_db": -23,
+   "pan": 0.25,
+   "args": {
+    "note": "F5",
+    "dur": 2.2,
+    "seed": 86,
+    "bright": 0.35
+   }
+  },
+  {
+   "id": "brief-in",
+   "at": 123.423,
+   "gen": "settle",
+   "gain_db": -23,
+   "pan": -0.3,
+   "args": {
+    "seed": 87,
+    "size": 0.85
+   }
+  },
+  {
+   "id": "brief-type",
+   "at": 123.603,
+   "gen": "scratch",
+   "gain_db": -28,
+   "pan": -0.35,
+   "dur": 1.55,
+   "args": {
+    "seed": 88
+   },
+   "fade_in": 0.05,
+   "fade_out": 0.15,
+   "lp": 5000
+  },
+  {
+   "id": "seal-xiang",
+   "at": 125.26,
+   "gen": "brass_tick",
+   "gain_db": -21,
+   "pan": -0.3,
+   "args": {
+    "seed": 89,
+    "size": 0.75
+   }
+  },
+  {
+   "id": "tower-first",
+   "at": [
+    124.56,
+    124.06,
+    125.16,
+    124.76,
+    125.66,
+    124.36
+   ],
+   "gen": "brass_tick",
+   "gain_db": -27,
+   "pan": [
+    0.1,
+    0.15,
+    0.25,
+    0.35,
+    0.45,
+    0.05
+   ],
+   "args": {
+    "size": 0.8
+   },
+   "rotate": true,
+   "fade_out": 0.04
+  },
+  {
+   "id": "skyline-dust",
+   "at": 124.1,
+   "gen": "dust",
+   "gain_db": -31,
+   "pan": 0.2,
+   "dur": 8.4,
+   "args": {
+    "seed": 90,
+    "rate": 13.0
+   },
+   "fade_in": 0.4,
+   "fade_out": 0.6
+  },
+  {
+   "id": "stat-note",
+   "at": 128.24,
+   "gen": "bell",
+   "gain_db": -17,
+   "pan": 0.3,
+   "args": {
+    "note": "C5",
+    "dur": 2.6,
+    "seed": 91,
+    "bright": 0.45
+   }
+  },
+  {
+   "id": "skyline-settle",
+   "at": 132.55,
+   "gen": "settle",
+   "gain_db": -22,
+   "pan": 0.25,
+   "args": {
+    "seed": 92,
+    "size": 0.9
+   }
+  },
+  {
+   "id": "prompt-in",
+   "at": 136.157,
+   "gen": "settle",
+   "gain_db": -21,
+   "pan": 0.0,
+   "args": {
+    "seed": 93,
+    "size": 0.9
+   }
+  },
+  {
+   "id": "prompt-note",
+   "at": 136.197,
+   "gen": "bell",
+   "gain_db": -18,
+   "pan": 0.0,
+   "args": {
+    "note": "F4",
+    "dur": 2.4,
+    "seed": 94,
+    "bright": 0.4
+   }
+  },
+  {
+   "id": "prompt-typing",
+   "at": 136.55,
+   "gen": "scratch",
+   "gain_db": -27,
+   "pan": 0.0,
+   "dur": 1.5,
+   "args": {
+    "seed": 95
+   },
+   "fade_in": 0.05,
+   "fade_out": 0.15,
+   "lp": 5000
+  },
+  {
+   "id": "chip-tick",
+   "at": [
+    137.94,
+    138.16,
+    138.38
+   ],
+   "gen": "pluck",
+   "gain_db": -24,
+   "pan": [
+    -0.25,
+    0.0,
+    0.25
+   ],
+   "dur": 1.2,
+   "args": {
+    "note": "C5",
+    "bright": 0.5
+   },
+   "rotate": true
+  },
+  {
+   "id": "hum-door2",
+   "at": 140.4,
+   "gen": "hum",
+   "gain_db": -27,
+   "pan": 0.0,
+   "dur": 8.4,
+   "args": {
+    "seed": 96,
+    "f0": 48.0,
+    "harmonics": [
+     1,
+     0.4,
+     0.2
+    ],
+    "am": 0.2
+   },
+   "fade_in": 0.6,
+   "fade_out": 0.5
+  },
+  {
+   "id": "door-tick",
+   "at": 140.418,
+   "gen": "brass_tick",
+   "gain_db": -24,
+   "pan": 0.0,
+   "args": {
+    "seed": 97,
+    "size": 1.1
+   }
+  },
+  {
+   "id": "red-arc2",
+   "at": 140.75,
+   "gen": "brass_tick",
+   "gain_db": -24,
+   "pan": -0.3,
+   "args": {
+    "seed": 98,
+    "size": 1.0
+   }
+  },
+  {
+   "id": "open-swell",
+   "at": 144.18,
+   "gen": "swell",
+   "gain_db": -12,
+   "pan": 0.0,
+   "dur": 0.62,
+   "args": {
+    "seed": 99,
+    "f_lo": 400,
+    "f_hi": 6500,
+    "curve": 2.4
+   },
+   "fade_in": 0.15,
+   "fade_out": 0.1
+  },
+  {
+   "id": "open-settle",
+   "at": 144.67,
+   "gen": "settle",
+   "gain_db": -17,
+   "pan": 0.0,
+   "args": {
+    "seed": 100,
+    "size": 1.35
+   }
+  },
+  {
+   "id": "open-note",
+   "at": 144.72,
+   "gen": "bell",
+   "gain_db": -19,
+   "pan": 0.0,
+   "args": {
+    "note": "C5",
+    "dur": 2.8,
+    "seed": 101,
+    "bright": 0.45
+   }
+  },
+  {
+   "id": "open-chord",
+   "at": 144.73999999999998,
+   "gen": "chord",
+   "gain_db": -24,
+   "pan": 0.0,
+   "dur": 3.5,
+   "args": {
+    "freqs": [
+     174.61,
+     261.63,
+     349.23
+    ],
+    "attack": 0.5,
+    "release": 1.0,
+    "seed": 102,
+    "breath": 0.12
+   },
+   "fade_in": 0.4,
+   "fade_out": 0.9
+  },
+  {
+   "id": "chip-fly",
+   "at": 145.4,
+   "gen": "gliss_noise",
+   "gain_db": -26,
+   "pan": 0.2,
+   "dur": 2.0,
+   "args": {
+    "seed": 103,
+    "path": [
+     [
+      0,
+      260
+     ],
+     [
+      2.0,
+      640
+     ]
+    ],
+    "bw": 0.5
+   },
+   "fade_in": 0.2,
+   "fade_out": 0.25
+  },
+  {
+   "id": "quote-swell",
+   "at": 147.94,
+   "gen": "swell",
+   "gain_db": -15,
+   "pan": 0.1,
+   "dur": 0.95,
+   "args": {
+    "seed": 104,
+    "f_lo": 350,
+    "f_hi": 7500,
+    "curve": 2.6,
+    "sub_hz": 87.3
+   },
+   "fade_in": 0.25,
+   "fade_out": 0.12
+  },
+  {
+   "id": "quote-settle",
+   "at": 148.89,
+   "gen": "settle",
+   "gain_db": -14,
+   "pan": 0.15,
+   "args": {
+    "seed": 105,
+    "size": 1.45
+   }
+  },
+  {
+   "id": "quote-note",
+   "at": 148.91,
+   "gen": "soft_piano",
+   "gain_db": -15,
+   "pan": 0.1,
+   "args": {
+    "note": "F4",
+    "dur": 3.2,
+    "seed": 106,
+    "vel": 0.7
+   }
+  },
+  {
+   "id": "quote-note2",
+   "at": 148.98999999999998,
+   "gen": "soft_piano",
+   "gain_db": -18,
+   "pan": 0.2,
+   "args": {
+    "note": "C5",
+    "dur": 3.0,
+    "seed": 107,
+    "vel": 0.6
+   }
+  },
+  {
+   "id": "quote-chime",
+   "at": 149.15,
+   "gen": "bell",
+   "gain_db": -22,
+   "pan": 0.25,
+   "args": {
+    "note": "F5",
+    "dur": 2.2,
+    "seed": 108,
+    "bright": 0.35
+   }
+  },
+  {
+   "id": "chat-push",
+   "at": 152.55,
+   "gen": "swell",
+   "gain_db": -13,
+   "pan": 0.0,
+   "dur": 0.7,
+   "args": {
+    "seed": 109,
+    "f_lo": 500,
+    "f_hi": 5000,
+    "curve": 2.0
+   },
+   "fade_in": 0.25,
+   "fade_out": 0.15
+  },
+  {
+   "id": "bubble-user",
+   "at": 153.38,
+   "gen": "brass_tick",
+   "gain_db": -25,
+   "pan": 0.25,
+   "args": {
+    "seed": 110,
+    "size": 0.7
+   }
+  },
+  {
+   "id": "typing-dots",
+   "at": [
+    154.25,
+    154.55,
+    154.88
+   ],
+   "gen": "brass_tick",
+   "gain_db": -31,
+   "pan": 0.05,
+   "args": {
+    "size": 1.25
+   },
+   "rotate": true,
+   "fade_out": 0.04
+  },
+  {
+   "id": "bubble-reply",
+   "at": 155.29,
+   "gen": "bell",
+   "gain_db": -20,
+   "pan": 0.05,
+   "args": {
+    "note": "C5",
+    "dur": 2.0,
+    "seed": 111,
+    "bright": 0.4
+   }
+  },
+  {
+   "id": "reply-tick",
+   "at": 155.29,
+   "gen": "soft_piano",
+   "gain_db": -25,
+   "pan": 0.05,
+   "args": {
+    "note": "F4",
+    "dur": 1.8,
+    "seed": 112,
+    "vel": 0.5
+   }
+  },
+  {
+   "id": "end-swell",
+   "at": 156.674,
+   "gen": "swell",
+   "gain_db": -19,
+   "pan": 0.0,
+   "dur": 0.78,
+   "args": {
+    "seed": 113,
+    "f_lo": 300,
+    "f_hi": 6500,
+    "curve": 2.4
+   },
+   "fade_in": 0.25,
+   "fade_out": 0.12
+  },
+  {
+   "id": "end-settle",
+   "at": 157.41400000000002,
+   "gen": "settle",
+   "gain_db": -13,
+   "pan": 0.0,
+   "args": {
+    "seed": 114,
+    "size": 1.5
+   }
+  },
+  {
+   "id": "end-note",
+   "at": 157.434,
+   "gen": "soft_piano",
+   "gain_db": -16,
+   "pan": -0.1,
+   "args": {
+    "note": "F4",
+    "dur": 3.4,
+    "seed": 115,
+    "vel": 0.65
+   }
+  },
+  {
+   "id": "end-note2",
+   "at": 157.69400000000002,
+   "gen": "bell",
+   "gain_db": -19,
+   "pan": 0.12,
+   "args": {
+    "note": "C5",
+    "dur": 3.0,
+    "seed": 116,
+    "bright": 0.4
+   }
+  },
+  {
+   "id": "end-note3",
+   "at": 158.074,
+   "gen": "bell",
+   "gain_db": -22,
+   "pan": 0.0,
+   "args": {
+    "note": "F5",
+    "dur": 2.8,
+    "seed": 117,
+    "bright": 0.3
+   }
+  },
+  {
+   "id": "ask-in",
+   "at": 158.674,
+   "gen": "pluck",
+   "gain_db": -22,
+   "pan": 0.0,
+   "args": {
+    "note": "F3",
+    "dur": 2.4,
+    "seed": 118,
+    "bright": 0.4
+   }
+  }
+ ]
+}

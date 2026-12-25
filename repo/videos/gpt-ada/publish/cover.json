@@ -1,0 +1,18 @@
+{
+  "out": "covers",
+  "title": "GPT-Ada",
+  "subtitle": "最强的模型，\n为什么[锁起来]？",
+  "seal": "限",
+  "accent": "#D9472F",
+  "highlight": "#F2A33A",
+  "font": "song",
+  "fill": "gold",
+  "title_y": 0.46,
+  "caps": "VIBE 知识大赏 · OPENAI VOYAGER",
+  "panels": [
+    {"img": "frames/vault.png", "box": [1000, 160, 2840, 2000], "core": [1250, 220, 2590, 1900]},
+    {"img": "frames/phones.png", "box": [1300, 300, 3200, 1960], "core": [1700, 400, 3100, 1900]}
+  ],
+  "src_size": [3840, 2160],
+  "bg": "#07070B"
+}

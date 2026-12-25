@@ -1,0 +1,88 @@
+{
+ "ok": true,
+ "mode": "splice-at-dip",
+ "audio": "assets/bgm/we-never.mp3",
+ "map": "sound/bgm-map.json",
+ "out": "assets/bgm-synced.wav",
+ "file_peak_dbfs": -1.0,
+ "file_scale_db": -3.04,
+ "native_peak_dbfs": 2.04,
+ "film": {
+  "b0": 0.092,
+  "bar": 4.2514,
+  "length": 161.0,
+  "title_bar": 4.0,
+  "dip_bar": 18.0,
+  "twist_bar": 22.0,
+  "end_bar": 37.0
+ },
+ "track": {
+  "b0": 0.42550000000000004,
+  "bar": 4.25552000000006,
+  "duration": 189.86
+ },
+ "offsets": {
+  "title": 0.35,
+  "drop": 8.935,
+  "drift_s": 8.585,
+  "drift_bars": 2.02
+ },
+ "segments": [
+  {
+   "tag": "head",
+   "film": [
+    0.0,
+    76.601
+   ],
+   "native": [
+    0.35,
+    76.951
+   ]
+  },
+  {
+   "tag": "dip-onwards",
+   "film": [
+    76.581,
+    161.0
+   ],
+   "native": [
+    85.516,
+    169.935
+   ]
+  }
+ ],
+ "anchors": {
+  "title_lift": {
+   "native": 17.448,
+   "film": 17.098,
+   "film_bar": 4.0,
+   "film_target": 17.098
+  },
+  "dip": {
+   "native_from_bar": 20,
+   "film": 76.601,
+   "film_bar": 18.0,
+   "film_target": 76.617
+  },
+  "drop": {
+   "native": 102.558,
+   "native_onset": 102.638,
+   "film": 93.623,
+   "film_bar": 22.0,
+   "film_target": 93.623
+  },
+  "outro": {
+   "native": 166.391,
+   "film": 157.456,
+   "film_bar": 37.0,
+   "film_target": 157.394
+  }
+ },
+ "fade_out": [
+  157.394,
+  161.0
+ ],
+ "warnings": [
+  "skip native 76.95-85.52s (8.56s, ~2 bars); film dip bar 18 now plays the track's descent from native bar 20 (native 85.54s)"
+ ]
+}

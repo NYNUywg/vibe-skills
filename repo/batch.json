@@ -1,0 +1,15 @@
+{
+  "defaults": {
+    "target_gain_db": -4.2, "length": 161,
+    "film_b0": 0.092, "film_bar": 4.2514,
+    "title_bar": 4, "dip_bar": 18, "twist_bar": 22, "end_bar": 37,
+    "flash_opacity": 0.72
+  },
+  "episodes": [
+    {
+      "slug": "gpt-ada",
+      "dir": "videos/gpt-ada",
+      "audio": "videos/gpt-ada/assets/bgm/we-never.mp3"
+    }
+  ]
+}
